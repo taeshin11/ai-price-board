@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "title": "Compare AI Pricing in Seconds",
+    "subtitle": "Real pricing for {count} AI models — tokens, costs, and features side by side",
+    "badge": "Updated April 2026"
+  },
+  "nav": {
+    "home": "Home",
+    "models": "Models",
+    "providers": "Providers",
+    "calculator": "Calculator",
+    "compare": "Compare"
+  },
+  "category": {
+    "all": "All Models",
+    "llm": "Language Models",
+    "image": "Image Generation",
+    "code": "Code Assistants",
+    "voice": "Voice & Speech",
+    "embedding": "Embeddings"
+  },
+  "filter": {
+    "freeOnly": "Free tier only",
+    "sortBy": "Sort by",
+    "cheapest": "Cheapest first",
+    "mostExpensive": "Most expensive first",
+    "largestContext": "Largest context",
+    "provider": "Provider",
+    "allProviders": "All providers",
+    "search": "Search models..."
+  },
+  "table": {
+    "model": "Model",
+    "provider": "Provider",
+    "inputCost": "Input / 1M tokens",
+    "outputCost": "Output / 1M tokens",
+    "context": "Context Window",
+    "features": "Features",
+    "tier": "Tier",
+    "actions": "Actions",
+    "viewDetails": "Details",
+    "compare": "Compare"
+  },
+  "tool": {
+    "inputCost": "Input cost per 1M tokens",
+    "outputCost": "Output cost per 1M tokens",
+    "contextWindow": "Context window",
+    "freeTier": "Free tier",
+    "paidOnly": "Paid only",
+    "features": "Features",
+    "apiUrl": "API Documentation",
+    "useCases": "Best Use Cases",
+    "pricing": "Pricing Details",
+    "provider": "Provider"
+  },
+  "calculator": {
+    "title": "Token Cost Calculator",
+    "subtitle": "Estimate your monthly AI costs",
+    "inputTokens": "Daily input tokens",
+    "outputTokens": "Daily output tokens",
+    "workingDays": "Working days per month",
+    "monthlyEstimate": "Monthly estimate",
+    "perRequest": "Per 1K tokens",
+    "calculate": "Calculate",
+    "results": "Cost Results",
+    "cheapestOption": "Cheapest option",
+    "selectModel": "Select model"
+  },
+  "compare": {
+    "title": "Compare AI Models",
+    "subtitle": "Select two models to compare side by side",
+    "betterForBudget": "Better for budget",
+    "betterForCapability": "Better for capability",
+    "selectFirst": "Select first model",
+    "selectSecond": "Select second model",
+    "addToCompare": "Add to compare",
+    "clearAll": "Clear all",
+    "winner": "Winner",
+    "tied": "Tied"
+  },
+  "provider": {
+    "title": "AI Providers",
+    "subtitle": "Explore models by provider",
+    "models": "Models",
+    "website": "Website",
+    "founded": "Founded",
+    "hq": "Headquarters",
+    "funding": "Funding Stage"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "What is a token in AI pricing?",
+    "a1": "A token is roughly 4 characters or 0.75 words of text. Pricing is calculated per million tokens (1M tokens ≈ 750,000 words). Input tokens are what you send to the model; output tokens are what it generates.",
+    "q2": "How is AI pricing calculated?",
+    "a2": "AI API pricing is typically split between input (prompt) tokens and output (completion) tokens. You pay separately for what you send and what the model generates. Output tokens are usually 2-5x more expensive than input tokens.",
+    "q3": "Which AI model is cheapest?",
+    "a3": "Gemini 1.5 Flash and GPT-4o mini are among the most affordable options at under $0.15 per million input tokens. DeepSeek V3 offers excellent performance at very low cost.",
+    "q4": "What is context window?",
+    "a4": "Context window is the maximum amount of text a model can process in one request. Larger context windows let you send longer documents, conversations, or codebases in a single call.",
+    "q5": "Are there free AI APIs?",
+    "a5": "Yes! Google's Gemini 1.5 Flash and Gemini 2.0 Flash have free tiers. Meta's Llama models are open-source and free to run. Many providers offer free trial credits for new accounts."
+  },
+  "footer": {
+    "tagline": "Compare AI tool pricing — tokens, costs, features side by side",
+    "visitorsToday": "Visitors today",
+    "visitorsTotal": "Total visitors",
+    "lastVerified": "Prices last verified",
+    "copyright": "© 2026 AIPriceBoard. All rights reserved.",
+    "links": {
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "contact": "Contact"
+    }
+  },
+  "schema": {
+    "appName": "AIPriceBoard",
+    "appDescription": "Compare AI tool pricing — tokens, costs, and features side by side. Find the cheapest LLM, image, voice, and code AI APIs."
+  }
+}

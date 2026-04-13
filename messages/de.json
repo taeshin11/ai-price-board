@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "title": "KI-Preise in Sekunden vergleichen",
+    "subtitle": "Echte Preise für {count} KI-Modelle — Token, Kosten und Funktionen nebeneinander",
+    "badge": "Aktualisiert April 2026"
+  },
+  "nav": {
+    "home": "Startseite",
+    "models": "Modelle",
+    "providers": "Anbieter",
+    "calculator": "Rechner",
+    "compare": "Vergleichen"
+  },
+  "category": {
+    "all": "Alle Modelle",
+    "llm": "Sprachmodelle",
+    "image": "Bildgenerierung",
+    "code": "Code-Assistenten",
+    "voice": "Sprache & Rede",
+    "embedding": "Embeddings"
+  },
+  "filter": {
+    "freeOnly": "Nur kostenlose Stufe",
+    "sortBy": "Sortieren nach",
+    "cheapest": "Günstigste zuerst",
+    "mostExpensive": "Teuerste zuerst",
+    "largestContext": "Größter Kontext",
+    "provider": "Anbieter",
+    "allProviders": "Alle Anbieter",
+    "search": "Modelle suchen..."
+  },
+  "table": {
+    "model": "Modell",
+    "provider": "Anbieter",
+    "inputCost": "Eingabe / 1M Token",
+    "outputCost": "Ausgabe / 1M Token",
+    "context": "Kontextfenster",
+    "features": "Funktionen",
+    "tier": "Stufe",
+    "actions": "Aktionen",
+    "viewDetails": "Details",
+    "compare": "Vergleichen"
+  },
+  "tool": {
+    "inputCost": "Eingabekosten pro 1M Token",
+    "outputCost": "Ausgabekosten pro 1M Token",
+    "contextWindow": "Kontextfenster",
+    "freeTier": "Kostenlose Stufe",
+    "paidOnly": "Nur kostenpflichtig",
+    "features": "Funktionen",
+    "apiUrl": "API-Dokumentation",
+    "useCases": "Beste Anwendungsfälle",
+    "pricing": "Preisdetails",
+    "provider": "Anbieter"
+  },
+  "calculator": {
+    "title": "Token-Kostenrechner",
+    "subtitle": "Schätzen Sie Ihre monatlichen KI-Kosten",
+    "inputTokens": "Tägliche Eingabe-Token",
+    "outputTokens": "Tägliche Ausgabe-Token",
+    "workingDays": "Arbeitstage pro Monat",
+    "monthlyEstimate": "Monatliche Schätzung",
+    "perRequest": "Pro 1K Token",
+    "calculate": "Berechnen",
+    "results": "Kostenergebnisse",
+    "cheapestOption": "Günstigste Option",
+    "selectModel": "Modell auswählen"
+  },
+  "compare": {
+    "title": "KI-Modelle vergleichen",
+    "subtitle": "Wählen Sie zwei Modelle für einen Vergleich",
+    "betterForBudget": "Besser für das Budget",
+    "betterForCapability": "Besser für die Leistung",
+    "selectFirst": "Erstes Modell auswählen",
+    "selectSecond": "Zweites Modell auswählen",
+    "addToCompare": "Zum Vergleich hinzufügen",
+    "clearAll": "Alle löschen",
+    "winner": "Gewinner",
+    "tied": "Unentschieden"
+  },
+  "provider": {
+    "title": "KI-Anbieter",
+    "subtitle": "Modelle nach Anbieter erkunden",
+    "models": "Modelle",
+    "website": "Website",
+    "founded": "Gegründet",
+    "hq": "Hauptsitz",
+    "funding": "Finanzierungsphase"
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "q1": "Was ist ein Token bei KI-Preisen?",
+    "a1": "Ein Token entspricht etwa 4 Zeichen oder 0,75 Wörtern. Preise werden pro Million Token berechnet.",
+    "q2": "Wie werden KI-Preise berechnet?",
+    "a2": "KI-API-Preise sind typischerweise in Eingabe- und Ausgabe-Token aufgeteilt. Ausgabe-Token sind normalerweise 2-5x teurer.",
+    "q3": "Welches KI-Modell ist am günstigsten?",
+    "a3": "Gemini 1.5 Flash und GPT-4o mini sind unter den günstigsten Optionen, unter $0,15 pro Million Eingabe-Token.",
+    "q4": "Was ist ein Kontextfenster?",
+    "a4": "Das Kontextfenster ist die maximale Textmenge, die ein Modell in einer Anfrage verarbeiten kann.",
+    "q5": "Gibt es kostenlose KI-APIs?",
+    "a5": "Ja! Googles Gemini 1.5 Flash und Gemini 2.0 Flash haben kostenlose Stufen. Metas Llama-Modelle sind Open-Source und kostenlos."
+  },
+  "footer": {
+    "tagline": "KI-Tool-Preise vergleichen — Token, Kosten, Funktionen nebeneinander",
+    "visitorsToday": "Besucher heute",
+    "visitorsTotal": "Gesamtbesucher",
+    "lastVerified": "Preise zuletzt verifiziert",
+    "copyright": "© 2026 AIPriceBoard. Alle Rechte vorbehalten.",
+    "links": {
+      "privacy": "Datenschutz",
+      "terms": "Bedingungen",
+      "contact": "Kontakt"
+    }
+  },
+  "schema": {
+    "appName": "AIPriceBoard",
+    "appDescription": "KI-Tool-Preise vergleichen — Token, Kosten und Funktionen nebeneinander."
+  }
+}

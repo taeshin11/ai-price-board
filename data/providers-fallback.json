@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "openai",
+    "name": "OpenAI",
+    "website": "https://openai.com",
+    "description": "Creator of GPT series and ChatGPT. Leading AI research company.",
+    "fundingStage": "Private",
+    "founded": 2015,
+    "hq": "San Francisco, CA"
+  },
+  {
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "website": "https://anthropic.com",
+    "description": "AI safety company behind Claude. Focused on safe and beneficial AI.",
+    "fundingStage": "Private",
+    "founded": 2021,
+    "hq": "San Francisco, CA"
+  },
+  {
+    "slug": "google",
+    "name": "Google",
+    "website": "https://ai.google.dev",
+    "description": "Creator of Gemini models. Offers both free and paid AI APIs.",
+    "fundingStage": "Public",
+    "founded": 1998,
+    "hq": "Mountain View, CA"
+  },
+  {
+    "slug": "meta",
+    "name": "Meta",
+    "website": "https://llama.meta.com",
+    "description": "Open-source AI leader. Creator of Llama series of models.",
+    "fundingStage": "Public",
+    "founded": 2004,
+    "hq": "Menlo Park, CA"
+  },
+  {
+    "slug": "mistral",
+    "name": "Mistral AI",
+    "website": "https://mistral.ai",
+    "description": "European AI startup with efficient open and commercial models.",
+    "fundingStage": "Series B",
+    "founded": 2023,
+    "hq": "Paris, France"
+  },
+  {
+    "slug": "cohere",
+    "name": "Cohere",
+    "website": "https://cohere.com",
+    "description": "Enterprise-focused NLP platform with RAG capabilities.",
+    "fundingStage": "Series C",
+    "founded": 2019,
+    "hq": "Toronto, Canada"
+  },
+  {
+    "slug": "xai",
+    "name": "xAI",
+    "website": "https://x.ai",
+    "description": "Elon Musk's AI company, creator of Grok with real-time data access.",
+    "fundingStage": "Private",
+    "founded": 2023,
+    "hq": "Palo Alto, CA"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity AI",
+    "website": "https://perplexity.ai",
+    "description": "AI search engine with online models and citation support.",
+    "fundingStage": "Series B",
+    "founded": 2022,
+    "hq": "San Francisco, CA"
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "website": "https://deepseek.com",
+    "description": "Chinese AI lab offering powerful open-source models at low cost.",
+    "fundingStage": "Private",
+    "founded": 2023,
+    "hq": "Hangzhou, China"
+  },
+  {
+    "slug": "alibaba",
+    "name": "Alibaba Cloud",
+    "website": "https://qwenlm.github.io",
+    "description": "Creator of Qwen series, multilingual AI models for global markets.",
+    "fundingStage": "Public",
+    "founded": 1999,
+    "hq": "Hangzhou, China"
+  }
+]

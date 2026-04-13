@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "title": "AI価格を瞬時に比較",
+    "subtitle": "{count}のAIモデルの実際の価格 — トークン、コスト、機能を並べて比較",
+    "badge": "2026年4月更新"
+  },
+  "nav": {
+    "home": "ホーム",
+    "models": "モデル",
+    "providers": "プロバイダー",
+    "calculator": "計算機",
+    "compare": "比較"
+  },
+  "category": {
+    "all": "全モデル",
+    "llm": "言語モデル",
+    "image": "画像生成",
+    "code": "コードアシスタント",
+    "voice": "音声・スピーチ",
+    "embedding": "埋め込み"
+  },
+  "filter": {
+    "freeOnly": "無料ティアのみ",
+    "sortBy": "並び替え",
+    "cheapest": "最安値順",
+    "mostExpensive": "最高値順",
+    "largestContext": "最大コンテキスト順",
+    "provider": "プロバイダー",
+    "allProviders": "全プロバイダー",
+    "search": "モデルを検索..."
+  },
+  "table": {
+    "model": "モデル",
+    "provider": "プロバイダー",
+    "inputCost": "入力 / 100万トークン",
+    "outputCost": "出力 / 100万トークン",
+    "context": "コンテキストウィンドウ",
+    "features": "機能",
+    "tier": "ティア",
+    "actions": "操作",
+    "viewDetails": "詳細",
+    "compare": "比較"
+  },
+  "tool": {
+    "inputCost": "100万トークンあたりの入力コスト",
+    "outputCost": "100万トークンあたりの出力コスト",
+    "contextWindow": "コンテキストウィンドウ",
+    "freeTier": "無料ティア",
+    "paidOnly": "有料のみ",
+    "features": "機能",
+    "apiUrl": "APIドキュメント",
+    "useCases": "最適なユースケース",
+    "pricing": "価格詳細",
+    "provider": "プロバイダー"
+  },
+  "calculator": {
+    "title": "トークンコスト計算機",
+    "subtitle": "月間AIコストの見積もり",
+    "inputTokens": "1日あたりの入力トークン",
+    "outputTokens": "1日あたりの出力トークン",
+    "workingDays": "月の稼働日数",
+    "monthlyEstimate": "月間見積もり",
+    "perRequest": "1Kトークンあたり",
+    "calculate": "計算",
+    "results": "コスト結果",
+    "cheapestOption": "最安値オプション",
+    "selectModel": "モデルを選択"
+  },
+  "compare": {
+    "title": "AIモデルを比較",
+    "subtitle": "2つのモデルを選択して並べて比較",
+    "betterForBudget": "コスト重視に最適",
+    "betterForCapability": "性能重視に最適",
+    "selectFirst": "最初のモデルを選択",
+    "selectSecond": "2番目のモデルを選択",
+    "addToCompare": "比較に追加",
+    "clearAll": "すべてクリア",
+    "winner": "勝者",
+    "tied": "同点"
+  },
+  "provider": {
+    "title": "AIプロバイダー",
+    "subtitle": "プロバイダー別にモデルを探索",
+    "models": "モデル",
+    "website": "ウェブサイト",
+    "founded": "設立年",
+    "hq": "本社",
+    "funding": "資金調達ステージ"
+  },
+  "faq": {
+    "title": "よくある質問",
+    "q1": "AI価格のトークンとは何ですか？",
+    "a1": "トークンは約4文字または0.75単語に相当します。価格は100万トークン単位で計算されます。",
+    "q2": "AI価格はどのように計算されますか？",
+    "a2": "AI APIの価格は通常、入力トークンと出力トークンに分かれています。出力トークンは通常、入力トークンの2〜5倍高くなります。",
+    "q3": "最も安いAIモデルはどれですか？",
+    "a3": "Gemini 1.5 FlashとGPT-4o miniが最も手頃なオプションの一つで、入力100万トークンあたり$0.15未満です。",
+    "q4": "コンテキストウィンドウとは何ですか？",
+    "a4": "コンテキストウィンドウは、モデルが1回のリクエストで処理できる最大テキスト量です。",
+    "q5": "無料のAI APIはありますか？",
+    "a5": "はい！GoogleのGemini 1.5 FlashとGemini 2.0 Flashには無料ティアがあります。MetaのLlamaモデルはオープンソースで無料です。"
+  },
+  "footer": {
+    "tagline": "AIツールの価格比較 — トークン、コスト、機能を並べて",
+    "visitorsToday": "本日の訪問者",
+    "visitorsTotal": "総訪問者数",
+    "lastVerified": "価格最終確認",
+    "copyright": "© 2026 AIPriceBoard. 全著作権所有。",
+    "links": {
+      "privacy": "プライバシー",
+      "terms": "利用規約",
+      "contact": "お問い合わせ"
+    }
+  },
+  "schema": {
+    "appName": "AIPriceBoard",
+    "appDescription": "AIツールの価格比較 — トークン、コスト、機能を並べて比較。"
+  }
+}

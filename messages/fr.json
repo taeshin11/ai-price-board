@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "title": "Comparez les prix de l'IA en secondes",
+    "subtitle": "Prix réels pour {count} modèles d'IA — tokens, coûts et fonctionnalités côte à côte",
+    "badge": "Mis à jour en avril 2026"
+  },
+  "nav": {
+    "home": "Accueil",
+    "models": "Modèles",
+    "providers": "Fournisseurs",
+    "calculator": "Calculateur",
+    "compare": "Comparer"
+  },
+  "category": {
+    "all": "Tous les modèles",
+    "llm": "Modèles de langage",
+    "image": "Génération d'images",
+    "code": "Assistants de code",
+    "voice": "Voix et parole",
+    "embedding": "Embeddings"
+  },
+  "filter": {
+    "freeOnly": "Niveau gratuit uniquement",
+    "sortBy": "Trier par",
+    "cheapest": "Les moins chers d'abord",
+    "mostExpensive": "Les plus chers d'abord",
+    "largestContext": "Plus grand contexte",
+    "provider": "Fournisseur",
+    "allProviders": "Tous les fournisseurs",
+    "search": "Rechercher des modèles..."
+  },
+  "table": {
+    "model": "Modèle",
+    "provider": "Fournisseur",
+    "inputCost": "Entrée / 1M tokens",
+    "outputCost": "Sortie / 1M tokens",
+    "context": "Fenêtre de contexte",
+    "features": "Fonctionnalités",
+    "tier": "Niveau",
+    "actions": "Actions",
+    "viewDetails": "Détails",
+    "compare": "Comparer"
+  },
+  "tool": {
+    "inputCost": "Coût d'entrée par 1M tokens",
+    "outputCost": "Coût de sortie par 1M tokens",
+    "contextWindow": "Fenêtre de contexte",
+    "freeTier": "Niveau gratuit",
+    "paidOnly": "Payant uniquement",
+    "features": "Fonctionnalités",
+    "apiUrl": "Documentation API",
+    "useCases": "Meilleurs cas d'usage",
+    "pricing": "Détails des prix",
+    "provider": "Fournisseur"
+  },
+  "calculator": {
+    "title": "Calculateur de coût des tokens",
+    "subtitle": "Estimez vos coûts IA mensuels",
+    "inputTokens": "Tokens d'entrée quotidiens",
+    "outputTokens": "Tokens de sortie quotidiens",
+    "workingDays": "Jours ouvrables par mois",
+    "monthlyEstimate": "Estimation mensuelle",
+    "perRequest": "Par 1K tokens",
+    "calculate": "Calculer",
+    "results": "Résultats des coûts",
+    "cheapestOption": "Option la moins chère",
+    "selectModel": "Sélectionner un modèle"
+  },
+  "compare": {
+    "title": "Comparer les modèles d'IA",
+    "subtitle": "Sélectionnez deux modèles pour comparer côte à côte",
+    "betterForBudget": "Meilleur pour le budget",
+    "betterForCapability": "Meilleur pour les capacités",
+    "selectFirst": "Sélectionner le premier modèle",
+    "selectSecond": "Sélectionner le deuxième modèle",
+    "addToCompare": "Ajouter à la comparaison",
+    "clearAll": "Tout effacer",
+    "winner": "Gagnant",
+    "tied": "Égalité"
+  },
+  "provider": {
+    "title": "Fournisseurs d'IA",
+    "subtitle": "Explorez les modèles par fournisseur",
+    "models": "Modèles",
+    "website": "Site web",
+    "founded": "Fondé",
+    "hq": "Siège social",
+    "funding": "Stade de financement"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "q1": "Qu'est-ce qu'un token dans le prix de l'IA ?",
+    "a1": "Un token équivaut à environ 4 caractères ou 0,75 mot. Les prix sont calculés par million de tokens.",
+    "q2": "Comment le prix de l'IA est-il calculé ?",
+    "a2": "Les prix des API IA sont généralement divisés entre tokens d'entrée et de sortie. Les tokens de sortie sont généralement 2 à 5 fois plus chers.",
+    "q3": "Quel est le modèle d'IA le moins cher ?",
+    "a3": "Gemini 1.5 Flash et GPT-4o mini sont parmi les options les plus abordables, à moins de 0,15 $ par million de tokens d'entrée.",
+    "q4": "Qu'est-ce que la fenêtre de contexte ?",
+    "a4": "La fenêtre de contexte est la quantité maximale de texte qu'un modèle peut traiter en une seule requête.",
+    "q5": "Y a-t-il des API IA gratuites ?",
+    "a5": "Oui ! Gemini 1.5 Flash et Gemini 2.0 Flash de Google ont des niveaux gratuits. Les modèles Llama de Meta sont open-source et gratuits."
+  },
+  "footer": {
+    "tagline": "Comparez les prix des outils IA — tokens, coûts, fonctionnalités côte à côte",
+    "visitorsToday": "Visiteurs aujourd'hui",
+    "visitorsTotal": "Total des visiteurs",
+    "lastVerified": "Prix vérifiés le",
+    "copyright": "© 2026 AIPriceBoard. Tous droits réservés.",
+    "links": {
+      "privacy": "Confidentialité",
+      "terms": "Conditions",
+      "contact": "Contact"
+    }
+  },
+  "schema": {
+    "appName": "AIPriceBoard",
+    "appDescription": "Comparez les prix des outils IA — tokens, coûts et fonctionnalités côte à côte."
+  }
+}

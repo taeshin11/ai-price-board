@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "title": "AI 가격을 초 만에 비교하세요",
+    "subtitle": "{count}개 AI 모델의 실제 가격 — 토큰, 비용, 기능을 한눈에 비교",
+    "badge": "2026년 4월 업데이트"
+  },
+  "nav": {
+    "home": "홈",
+    "models": "모델",
+    "providers": "공급자",
+    "calculator": "계산기",
+    "compare": "비교"
+  },
+  "category": {
+    "all": "전체 모델",
+    "llm": "언어 모델",
+    "image": "이미지 생성",
+    "code": "코드 어시스턴트",
+    "voice": "음성 및 스피치",
+    "embedding": "임베딩"
+  },
+  "filter": {
+    "freeOnly": "무료 티어만",
+    "sortBy": "정렬 기준",
+    "cheapest": "가장 저렴한 순",
+    "mostExpensive": "가장 비싼 순",
+    "largestContext": "가장 큰 컨텍스트",
+    "provider": "공급자",
+    "allProviders": "모든 공급자",
+    "search": "모델 검색..."
+  },
+  "table": {
+    "model": "모델",
+    "provider": "공급자",
+    "inputCost": "입력 / 1M 토큰",
+    "outputCost": "출력 / 1M 토큰",
+    "context": "컨텍스트 윈도우",
+    "features": "기능",
+    "tier": "티어",
+    "actions": "작업",
+    "viewDetails": "상세보기",
+    "compare": "비교"
+  },
+  "tool": {
+    "inputCost": "1M 토큰당 입력 비용",
+    "outputCost": "1M 토큰당 출력 비용",
+    "contextWindow": "컨텍스트 윈도우",
+    "freeTier": "무료 티어",
+    "paidOnly": "유료만",
+    "features": "기능",
+    "apiUrl": "API 문서",
+    "useCases": "최적 사용 사례",
+    "pricing": "가격 상세",
+    "provider": "공급자"
+  },
+  "calculator": {
+    "title": "토큰 비용 계산기",
+    "subtitle": "월간 AI 비용 추산",
+    "inputTokens": "일일 입력 토큰",
+    "outputTokens": "일일 출력 토큰",
+    "workingDays": "월 근무일",
+    "monthlyEstimate": "월 예상 비용",
+    "perRequest": "1K 토큰당",
+    "calculate": "계산",
+    "results": "비용 결과",
+    "cheapestOption": "가장 저렴한 옵션",
+    "selectModel": "모델 선택"
+  },
+  "compare": {
+    "title": "AI 모델 비교",
+    "subtitle": "두 모델을 선택해 나란히 비교하세요",
+    "betterForBudget": "예산에 더 적합",
+    "betterForCapability": "성능에 더 적합",
+    "selectFirst": "첫 번째 모델 선택",
+    "selectSecond": "두 번째 모델 선택",
+    "addToCompare": "비교에 추가",
+    "clearAll": "모두 지우기",
+    "winner": "승자",
+    "tied": "동점"
+  },
+  "provider": {
+    "title": "AI 공급자",
+    "subtitle": "공급자별 모델 탐색",
+    "models": "모델",
+    "website": "웹사이트",
+    "founded": "설립 연도",
+    "hq": "본사",
+    "funding": "투자 단계"
+  },
+  "faq": {
+    "title": "자주 묻는 질문",
+    "q1": "AI 가격에서 토큰이란 무엇인가요?",
+    "a1": "토큰은 대략 4개의 문자 또는 0.75개의 단어입니다. 가격은 백만 토큰(1M 토큰 ≈ 750,000 단어)당으로 계산됩니다.",
+    "q2": "AI 가격은 어떻게 계산되나요?",
+    "a2": "AI API 가격은 일반적으로 입력(프롬프트) 토큰과 출력(완성) 토큰으로 분리됩니다. 출력 토큰은 보통 입력 토큰보다 2-5배 더 비쌉니다.",
+    "q3": "가장 저렴한 AI 모델은 무엇인가요?",
+    "a3": "Gemini 1.5 Flash와 GPT-4o mini가 가장 저렴한 옵션 중 하나로, 입력 100만 토큰당 $0.15 미만입니다.",
+    "q4": "컨텍스트 윈도우란 무엇인가요?",
+    "a4": "컨텍스트 윈도우는 모델이 한 번의 요청에서 처리할 수 있는 최대 텍스트 양입니다.",
+    "q5": "무료 AI API가 있나요?",
+    "a5": "네! Google의 Gemini 1.5 Flash와 Gemini 2.0 Flash에는 무료 티어가 있습니다. Meta의 Llama 모델은 오픈소스로 무료로 사용할 수 있습니다."
+  },
+  "footer": {
+    "tagline": "AI 도구 가격 비교 — 토큰, 비용, 기능을 나란히",
+    "visitorsToday": "오늘 방문자",
+    "visitorsTotal": "총 방문자",
+    "lastVerified": "가격 마지막 확인",
+    "copyright": "© 2026 AIPriceBoard. 모든 권리 보유.",
+    "links": {
+      "privacy": "개인정보",
+      "terms": "이용약관",
+      "contact": "문의"
+    }
+  },
+  "schema": {
+    "appName": "AIPriceBoard",
+    "appDescription": "AI 도구 가격 비교 — 토큰, 비용, 기능을 나란히 비교하세요."
+  }
+}

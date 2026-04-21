@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const models = getAllModels();
   const providers = getAllProviders();
 
-  const staticRoutes = ['', '/models', '/providers', '/calculator', '/compare'];
+  const staticRoutes = ['', '/models', '/providers', '/calculator', '/compare', '/about', '/how-to-use', '/privacy', '/terms'];
 
   const entries: MetadataRoute.Sitemap = [];
 
@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         url: `${BASE_URL}/${locale}${route}`,
         lastModified: new Date(),
         changeFrequency: 'weekly',
-        priority: route === '' ? 1.0 : 0.8,
+        priority: route === '' ? 1.0 : ['/about', '/how-to-use'].includes(route) ? 0.7 : ['/privacy', '/terms'].includes(route) ? 0.4 : 0.8,
       });
     }
   }

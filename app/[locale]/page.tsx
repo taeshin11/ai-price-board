@@ -3,25 +3,48 @@ import { getAllModels } from '@/lib/models';
 import ModelTable from '@/components/pricing/ModelTable';
 import CostCalculator from '@/components/pricing/CostCalculator';
 import type { Metadata } from 'next';
+import { AdsterraNativeBanner } from '@/components/ads/AdsterraNativeBanner';
+import { AdsterraDisplay } from '@/components/ads/AdsterraDisplay';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const BASE = 'https://ai-price-board.vercel.app';
+  const title = 'AI API Pricing Comparison — GPT, Claude, Gemini & More | AIPriceBoard';
+  const description = 'Compare AI API prices across OpenAI, Anthropic, Google, and other LLM providers. Find the cheapest AI model for your use case. Updated April 2026.';
   return {
-    title: 'AI Pricing Comparison 2026: LLMs, Tokens & Features | AIPriceBoard',
-    description: 'Compare AI model pricing — GPT-4o, Claude, Gemini, Llama and more. Find the cheapest LLM API for your use case.',
+    title,
+    description,
+    keywords: ['AI API pricing', 'LLM pricing', 'GPT-4 price', 'Claude API cost', 'Gemini API pricing', 'AI cost comparison', 'AI token cost', 'cheapest AI API'],
     alternates: {
-      canonical: `https://ai-price-board.vercel.app/${locale}`,
+      canonical: `${BASE}/${locale}`,
       languages: {
-        en: 'https://ai-price-board.vercel.app/en',
-        ko: 'https://ai-price-board.vercel.app/ko',
-        ja: 'https://ai-price-board.vercel.app/ja',
-        zh: 'https://ai-price-board.vercel.app/zh',
-        es: 'https://ai-price-board.vercel.app/es',
-        fr: 'https://ai-price-board.vercel.app/fr',
-        de: 'https://ai-price-board.vercel.app/de',
-        pt: 'https://ai-price-board.vercel.app/pt',
-      }
-    }
+        en: `${BASE}/en`,
+        ko: `${BASE}/ko`,
+        ja: `${BASE}/ja`,
+        zh: `${BASE}/zh`,
+        es: `${BASE}/es`,
+        fr: `${BASE}/fr`,
+        de: `${BASE}/de`,
+        pt: `${BASE}/pt`,
+      },
+    },
+    openGraph: {
+      title,
+      description,
+      url: `${BASE}/${locale}`,
+      siteName: 'AIPriceBoard',
+      type: 'website',
+      locale: locale,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      site: '@aiPriceBoard',
+    },
+    other: {
+      'google-adsense-account': 'ca-pub-7098271335538021',
+    },
   };
 }
 
@@ -103,8 +126,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
       </section>
 
-      {/* Adsterra Native Banner Placeholder */}
-      <div id="adsterra-native-banner" style={{ margin: '1.5rem 0', width: '100%', minHeight: '1px' }}></div>
+      <AdsterraNativeBanner />
+      <AdsterraDisplay />
 
       {/* Model Table */}
       <section style={{ marginBottom: '3rem' }}>

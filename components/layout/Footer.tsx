@@ -41,7 +41,7 @@ export default function Footer() {
   return (
     <footer style={{ background: '#1e1b4b', color: '#c4b5fd', marginTop: '4rem' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
             <div className="flex items-center gap-2 mb-3">
               <TrendingUp style={{ color: '#a78bfa' }} size={20} />
@@ -66,6 +66,27 @@ export default function Footer() {
             </div>
           </div>
 
+          <div>
+            <h3 style={{ color: '#ffffff', fontWeight: 600, marginBottom: '1rem' }}>Info</h3>
+            <div className="flex flex-col gap-2">
+              {[
+                { href: `/${locale}/about`, label: 'About' },
+                { href: `/${locale}/how-to-use`, label: 'How to Use' },
+                { href: `/${locale}/privacy`, label: 'Privacy Policy' },
+                { href: `/${locale}/terms`, label: 'Terms of Service' },
+              ].map(link => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  style={{ color: '#c4b5fd', fontSize: '0.875rem', textDecoration: 'none' }}
+                  className="hover:text-white transition-colors"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
           <div className="text-right">
             <div style={{ fontSize: '0.8rem', marginBottom: '0.5rem' }}>
               <span>{t('visitorsToday')}: </span>
@@ -84,16 +105,15 @@ export default function Footer() {
         <div style={{ borderTop: '1px solid #2d2a5e', marginTop: '2rem', paddingTop: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
           <span style={{ fontSize: '0.8rem' }}>{t('copyright')}</span>
           <div className="flex gap-4">
-            {Object.entries(t.raw('links') as Record<string, string>).map(([key, val]) => (
-              <Link
-                key={key}
-                href={`/${locale}`}
-                style={{ color: '#c4b5fd', fontSize: '0.8rem', textDecoration: 'none' }}
-                className="hover:text-white"
-              >
-                {val}
-              </Link>
-            ))}
+            <Link href={`/${locale}/privacy`} style={{ color: '#c4b5fd', fontSize: '0.8rem', textDecoration: 'none' }} className="hover:text-white">
+              Privacy
+            </Link>
+            <Link href={`/${locale}/terms`} style={{ color: '#c4b5fd', fontSize: '0.8rem', textDecoration: 'none' }} className="hover:text-white">
+              Terms
+            </Link>
+            <Link href={`/${locale}/about`} style={{ color: '#c4b5fd', fontSize: '0.8rem', textDecoration: 'none' }} className="hover:text-white">
+              About
+            </Link>
           </div>
         </div>
       </div>

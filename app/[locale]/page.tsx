@@ -9,8 +9,8 @@ import { AdsterraDisplay } from '@/components/ads/AdsterraDisplay';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const BASE = 'https://ai-price-board.vercel.app';
-  const title = 'AI API Pricing Comparison — GPT, Claude, Gemini & More | AIPriceBoard';
-  const description = 'Compare AI API prices across OpenAI, Anthropic, Google, and other LLM providers. Find the cheapest AI model for your use case. Updated April 2026.';
+  const title = 'AI API Pricing Comparison — GPT-4.1, Claude 4.6, Gemini 2.5 & More | AIPriceBoard';
+  const description = 'Compare AI API prices for 29+ models: GPT-4.1, o3, Claude Opus 4.6, Gemini 2.5 Pro, DeepSeek R1 and more. Find the cheapest LLM for your use case. Updated April 2026.';
   return {
     title,
     description,

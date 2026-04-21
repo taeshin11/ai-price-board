@@ -8,7 +8,7 @@ export interface AIModel {
   features: string[];
   freeOrPaid: 'free' | 'paid';
   apiUrl: string;
-  category: 'llm' | 'image' | 'code' | 'voice' | 'embedding';
+  category: 'llm' | 'reasoning' | 'image' | 'code' | 'voice' | 'embedding';
 }
 
 export interface Provider {

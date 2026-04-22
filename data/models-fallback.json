@@ -3,169 +3,249 @@
     "slug": "gpt-4o",
     "name": "GPT-4o",
     "provider": "openai",
-    "inputPer1M": 2.50,
-    "outputPer1M": 10.00,
+    "inputPer1M": 2.5,
+    "outputPer1M": 10.0,
     "contextWindow": 128000,
-    "features": ["vision", "function-calling", "json-mode", "streaming"],
+    "features": [
+      "vision",
+      "function-calling",
+      "json-mode",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://platform.openai.com/docs/models/gpt-4o",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "gpt-4o-mini",
     "name": "GPT-4o mini",
     "provider": "openai",
     "inputPer1M": 0.15,
-    "outputPer1M": 0.60,
+    "outputPer1M": 0.6,
     "contextWindow": 128000,
-    "features": ["vision", "function-calling", "json-mode", "streaming"],
+    "features": [
+      "vision",
+      "function-calling",
+      "json-mode",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://platform.openai.com/docs/models/gpt-4o-mini",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "gpt-4-1",
     "name": "GPT-4.1",
     "provider": "openai",
-    "inputPer1M": 2.00,
-    "outputPer1M": 8.00,
+    "inputPer1M": 2.0,
+    "outputPer1M": 8.0,
     "contextWindow": 1047576,
-    "features": ["vision", "function-calling", "json-mode", "streaming"],
+    "features": [
+      "vision",
+      "function-calling",
+      "json-mode",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://platform.openai.com/docs/models/gpt-4.1",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "gpt-4-1-mini",
     "name": "GPT-4.1 mini",
     "provider": "openai",
-    "inputPer1M": 0.40,
-    "outputPer1M": 1.60,
+    "inputPer1M": 0.4,
+    "outputPer1M": 1.6,
     "contextWindow": 1047576,
-    "features": ["vision", "function-calling", "json-mode", "streaming"],
+    "features": [
+      "vision",
+      "function-calling",
+      "json-mode",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://platform.openai.com/docs/models/gpt-4.1-mini",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "gpt-4-1-nano",
     "name": "GPT-4.1 nano",
     "provider": "openai",
-    "inputPer1M": 0.10,
-    "outputPer1M": 0.40,
+    "inputPer1M": 0.1,
+    "outputPer1M": 0.4,
     "contextWindow": 1047576,
-    "features": ["vision", "function-calling", "json-mode", "streaming"],
+    "features": [
+      "vision",
+      "function-calling",
+      "json-mode",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://platform.openai.com/docs/models/gpt-4.1-nano",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "o1",
     "name": "o1",
     "provider": "openai",
-    "inputPer1M": 15.00,
-    "outputPer1M": 60.00,
+    "inputPer1M": 15.0,
+    "outputPer1M": 60.0,
     "contextWindow": 200000,
-    "features": ["vision", "function-calling", "streaming", "reasoning"],
+    "features": [
+      "vision",
+      "function-calling",
+      "streaming",
+      "reasoning"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://platform.openai.com/docs/models/o1",
-    "category": "reasoning"
+    "category": "reasoning",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "o1-mini",
     "name": "o1-mini",
     "provider": "openai",
-    "inputPer1M": 3.00,
-    "outputPer1M": 12.00,
+    "inputPer1M": 3.0,
+    "outputPer1M": 12.0,
     "contextWindow": 128000,
-    "features": ["streaming", "reasoning"],
+    "features": [
+      "streaming",
+      "reasoning"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://platform.openai.com/docs/models/o1-mini",
-    "category": "reasoning"
+    "category": "reasoning",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "o3",
     "name": "o3",
     "provider": "openai",
-    "inputPer1M": 10.00,
-    "outputPer1M": 40.00,
+    "inputPer1M": 10.0,
+    "outputPer1M": 40.0,
     "contextWindow": 200000,
-    "features": ["vision", "function-calling", "streaming", "reasoning"],
+    "features": [
+      "vision",
+      "function-calling",
+      "streaming",
+      "reasoning"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://platform.openai.com/docs/models/o3",
-    "category": "reasoning"
+    "category": "reasoning",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "o4-mini",
     "name": "o4-mini",
     "provider": "openai",
-    "inputPer1M": 1.10,
-    "outputPer1M": 4.40,
+    "inputPer1M": 1.1,
+    "outputPer1M": 4.4,
     "contextWindow": 200000,
-    "features": ["vision", "function-calling", "streaming", "reasoning"],
+    "features": [
+      "vision",
+      "function-calling",
+      "streaming",
+      "reasoning"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://platform.openai.com/docs/models/o4-mini",
-    "category": "reasoning"
+    "category": "reasoning",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "claude-opus-4-6",
     "name": "Claude Opus 4.6",
     "provider": "anthropic",
-    "inputPer1M": 15.00,
-    "outputPer1M": 75.00,
+    "inputPer1M": 15.0,
+    "outputPer1M": 75.0,
     "contextWindow": 200000,
-    "features": ["vision", "function-calling", "streaming", "computer-use"],
+    "features": [
+      "vision",
+      "function-calling",
+      "streaming",
+      "computer-use"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://www.anthropic.com/claude",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "claude-sonnet-4-6",
     "name": "Claude Sonnet 4.6",
     "provider": "anthropic",
-    "inputPer1M": 3.00,
-    "outputPer1M": 15.00,
+    "inputPer1M": 3.0,
+    "outputPer1M": 15.0,
     "contextWindow": 200000,
-    "features": ["vision", "function-calling", "streaming", "computer-use"],
+    "features": [
+      "vision",
+      "function-calling",
+      "streaming",
+      "computer-use"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://www.anthropic.com/claude",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "claude-haiku-4-5",
     "name": "Claude Haiku 4.5",
     "provider": "anthropic",
-    "inputPer1M": 0.80,
-    "outputPer1M": 4.00,
+    "inputPer1M": 0.8,
+    "outputPer1M": 4.0,
     "contextWindow": 200000,
-    "features": ["vision", "function-calling", "streaming"],
+    "features": [
+      "vision",
+      "function-calling",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://www.anthropic.com/claude",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "claude-3-5-sonnet",
     "name": "Claude 3.5 Sonnet",
     "provider": "anthropic",
-    "inputPer1M": 3.00,
-    "outputPer1M": 15.00,
+    "inputPer1M": 3.0,
+    "outputPer1M": 15.0,
     "contextWindow": 200000,
-    "features": ["vision", "function-calling", "streaming", "computer-use"],
+    "features": [
+      "vision",
+      "function-calling",
+      "streaming",
+      "computer-use"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://www.anthropic.com/claude/claude-3-5-sonnet",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "claude-3-5-haiku",
     "name": "Claude 3.5 Haiku",
     "provider": "anthropic",
-    "inputPer1M": 0.80,
-    "outputPer1M": 4.00,
+    "inputPer1M": 0.8,
+    "outputPer1M": 4.0,
     "contextWindow": 200000,
-    "features": ["vision", "function-calling", "streaming"],
+    "features": [
+      "vision",
+      "function-calling",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://www.anthropic.com/claude/claude-3-5-haiku",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "claude-3-haiku",
@@ -174,82 +254,122 @@
     "inputPer1M": 0.25,
     "outputPer1M": 1.25,
     "contextWindow": 200000,
-    "features": ["vision", "function-calling", "streaming"],
+    "features": [
+      "vision",
+      "function-calling",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://www.anthropic.com/claude/claude-3-haiku",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "gemini-2-5-pro",
     "name": "Gemini 2.5 Pro",
     "provider": "google",
     "inputPer1M": 1.25,
-    "outputPer1M": 10.00,
+    "outputPer1M": 10.0,
     "contextWindow": 1000000,
-    "features": ["vision", "multimodal", "function-calling", "streaming", "reasoning"],
+    "features": [
+      "vision",
+      "multimodal",
+      "function-calling",
+      "streaming",
+      "reasoning"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "gemini-2-0-flash",
     "name": "Gemini 2.0 Flash",
     "provider": "google",
-    "inputPer1M": 0.10,
-    "outputPer1M": 0.40,
+    "inputPer1M": 0.1,
+    "outputPer1M": 0.4,
     "contextWindow": 1000000,
-    "features": ["vision", "multimodal", "function-calling", "streaming", "live-api"],
+    "features": [
+      "vision",
+      "multimodal",
+      "function-calling",
+      "streaming",
+      "live-api"
+    ],
     "freeOrPaid": "free",
     "apiUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-2",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "gemini-1-5-pro",
     "name": "Gemini 1.5 Pro",
     "provider": "google",
     "inputPer1M": 1.25,
-    "outputPer1M": 5.00,
+    "outputPer1M": 5.0,
     "contextWindow": 2000000,
-    "features": ["vision", "multimodal", "function-calling", "streaming"],
+    "features": [
+      "vision",
+      "multimodal",
+      "function-calling",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://ai.google.dev/gemini-api/docs/models/gemini",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "gemini-1-5-flash",
     "name": "Gemini 1.5 Flash",
     "provider": "google",
     "inputPer1M": 0.075,
-    "outputPer1M": 0.30,
+    "outputPer1M": 0.3,
     "contextWindow": 1000000,
-    "features": ["vision", "multimodal", "function-calling", "streaming"],
+    "features": [
+      "vision",
+      "multimodal",
+      "function-calling",
+      "streaming"
+    ],
     "freeOrPaid": "free",
     "apiUrl": "https://ai.google.dev/gemini-api/docs/models/gemini",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "grok-3",
     "name": "Grok-3",
     "provider": "xai",
-    "inputPer1M": 3.00,
-    "outputPer1M": 15.00,
+    "inputPer1M": 3.0,
+    "outputPer1M": 15.0,
     "contextWindow": 131072,
-    "features": ["streaming", "real-time-data", "reasoning"],
+    "features": [
+      "streaming",
+      "real-time-data",
+      "reasoning"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://x.ai/grok",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "grok-2",
     "name": "Grok-2",
     "provider": "xai",
-    "inputPer1M": 2.00,
-    "outputPer1M": 10.00,
+    "inputPer1M": 2.0,
+    "outputPer1M": 10.0,
     "contextWindow": 131072,
-    "features": ["streaming", "real-time-data"],
+    "features": [
+      "streaming",
+      "real-time-data"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://x.ai/grok",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "deepseek-r1",
@@ -258,22 +378,33 @@
     "inputPer1M": 0.55,
     "outputPer1M": 2.19,
     "contextWindow": 64000,
-    "features": ["function-calling", "streaming", "open-source", "reasoning"],
+    "features": [
+      "function-calling",
+      "streaming",
+      "open-source",
+      "reasoning"
+    ],
     "freeOrPaid": "free",
     "apiUrl": "https://www.deepseek.com/",
-    "category": "reasoning"
+    "category": "reasoning",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "deepseek-v3",
     "name": "DeepSeek V3",
     "provider": "deepseek",
     "inputPer1M": 0.27,
-    "outputPer1M": 1.10,
+    "outputPer1M": 1.1,
     "contextWindow": 64000,
-    "features": ["function-calling", "streaming", "open-source"],
+    "features": [
+      "function-calling",
+      "streaming",
+      "open-source"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://www.deepseek.com/",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "llama-3-3-70b",
@@ -282,81 +413,117 @@
     "inputPer1M": 0.59,
     "outputPer1M": 0.79,
     "contextWindow": 128000,
-    "features": ["function-calling", "streaming", "open-source"],
+    "features": [
+      "function-calling",
+      "streaming",
+      "open-source"
+    ],
     "freeOrPaid": "free",
     "apiUrl": "https://llama.meta.com/",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "llama-3-1-405b",
     "name": "Llama 3.1 405B",
     "provider": "meta",
-    "inputPer1M": 3.00,
-    "outputPer1M": 3.00,
+    "inputPer1M": 3.0,
+    "outputPer1M": 3.0,
     "contextWindow": 128000,
-    "features": ["function-calling", "streaming", "open-source"],
+    "features": [
+      "function-calling",
+      "streaming",
+      "open-source"
+    ],
     "freeOrPaid": "free",
     "apiUrl": "https://llama.meta.com/",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "mistral-large",
     "name": "Mistral Large",
     "provider": "mistral",
-    "inputPer1M": 2.00,
-    "outputPer1M": 6.00,
+    "inputPer1M": 2.0,
+    "outputPer1M": 6.0,
     "contextWindow": 128000,
-    "features": ["function-calling", "streaming", "json-mode"],
+    "features": [
+      "function-calling",
+      "streaming",
+      "json-mode"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://mistral.ai/models/",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "mistral-small",
     "name": "Mistral Small",
     "provider": "mistral",
-    "inputPer1M": 0.20,
-    "outputPer1M": 0.60,
+    "inputPer1M": 0.2,
+    "outputPer1M": 0.6,
     "contextWindow": 32000,
-    "features": ["function-calling", "streaming", "json-mode"],
+    "features": [
+      "function-calling",
+      "streaming",
+      "json-mode"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://mistral.ai/models/",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "command-r-plus",
     "name": "Command R+",
     "provider": "cohere",
-    "inputPer1M": 2.50,
-    "outputPer1M": 10.00,
+    "inputPer1M": 2.5,
+    "outputPer1M": 10.0,
     "contextWindow": 128000,
-    "features": ["rag", "function-calling", "streaming"],
+    "features": [
+      "rag",
+      "function-calling",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://cohere.com/command",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "perplexity-online",
     "name": "Perplexity Online",
     "provider": "perplexity",
-    "inputPer1M": 1.00,
-    "outputPer1M": 1.00,
+    "inputPer1M": 1.0,
+    "outputPer1M": 1.0,
     "contextWindow": 127072,
-    "features": ["web-search", "citations", "streaming"],
+    "features": [
+      "web-search",
+      "citations",
+      "streaming"
+    ],
     "freeOrPaid": "paid",
     "apiUrl": "https://www.perplexity.ai/",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   },
   {
     "slug": "qwen-2-5",
     "name": "Qwen2.5",
     "provider": "alibaba",
-    "inputPer1M": 0.50,
-    "outputPer1M": 1.50,
+    "inputPer1M": 0.5,
+    "outputPer1M": 1.5,
     "contextWindow": 128000,
-    "features": ["function-calling", "streaming", "open-source", "multilingual"],
+    "features": [
+      "function-calling",
+      "streaming",
+      "open-source",
+      "multilingual"
+    ],
     "freeOrPaid": "free",
     "apiUrl": "https://qwenlm.github.io/",
-    "category": "llm"
+    "category": "llm",
+    "lastUpdated": "2026-04-22"
   }
 ]
